@@ -5,5 +5,4 @@ and one for analyzing the flow cytometry GFP fluoresence data from Saccharomyces
 
 Code for the plant and yeast analysis was run on Python 3.9.6.
 
-Analysis was done using raw data files. To see the calculated values (median or mean GFP, standard deviation, and p-value) for 
-the plant and yeast data, refer to SI tables 2 and 9.
+All calculated values (median or mean GFP, standard deviation, p-value, etc.) used for graphing and analysis of the plant and yeast data is reported in SI tables 2 and 9 of the publication. Analysis using this code was done using raw data files. If you would like the raw data files, please email me at laurenowens@berkeley.edu. 
